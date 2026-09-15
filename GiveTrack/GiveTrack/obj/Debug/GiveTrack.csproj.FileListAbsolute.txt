@@ -1,0 +1,15 @@
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\bin\Debug\GiveTrack.exe.config
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\bin\Debug\GiveTrack.exe
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\bin\Debug\GiveTrack.pdb
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\bin\Debug\System.Buffers.dll
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\bin\Debug\System.Memory.dll
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\obj\Debug\GiveTrack.csproj.AssemblyReference.cache
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\obj\Debug\GiveTrack.Properties.Resources.resources
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\obj\Debug\GiveTrack.csproj.GenerateResource.cache
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\obj\Debug\GiveTrack.csproj.CoreCompileInputs.cache
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\obj\Debug\GiveTrack.csproj.Up2Date
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\obj\Debug\GiveTrack.exe
+C:\Users\Zipho\Videos\GiveTrack\GiveTrack\obj\Debug\GiveTrack.pdb
