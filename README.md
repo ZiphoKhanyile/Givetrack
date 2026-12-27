@@ -51,8 +51,6 @@ GiveTrack/GiveTrack/
 ├─ LoginForm.cs  MainForm.cs  Session.cs  Theme.cs
 ```
 
-## Notes
 
-Built as a second-year project at Mangosuthu University of Technology for a real community organisation.
 
 <div align="center"><sub>Built by <a href="https://github.com/ZiphoKhanyile">Zipho Khanyile</a> · Durban, South Africa</sub></div>
